@@ -1,0 +1,26 @@
+{
+  "e5 эмбеддинги + LogReg": {
+    "weighted_f1": 0.6914,
+    "ms_per_review": 2.92
+  },
+  "e5 эмбеддинги + CatBoost": {
+    "weighted_f1": 0.7042,
+    "ms_per_review": 2.94
+  },
+  "Qwen2.5-3B zero-shot": {
+    "weighted_f1": 0.5012,
+    "ms_per_review": 212.15
+  },
+  "Qwen2.5-3B few-shot": {
+    "weighted_f1": 0.562,
+    "ms_per_review": 566.88
+  },
+  "ruBERT-base + LoRA": {
+    "weighted_f1": 0.775,
+    "ms_per_review": 1.71
+  },
+  "Qwen2.5-1.5B + LoRA": {
+    "weighted_f1": 0.8023,
+    "ms_per_review": 23.46
+  }
+}

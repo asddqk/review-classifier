@@ -1,0 +1,18 @@
+{
+  "Dummy (частый класс)": {
+    "weighted_f1": 0.289,
+    "ms_per_review": 0.0
+  },
+  "TF-IDF + LogReg": {
+    "weighted_f1": 0.7456,
+    "ms_per_review": 0.189
+  },
+  "TF-IDF + LogReg на метках LLM": {
+    "weighted_f1": 0.726,
+    "ms_per_review": 0.23
+  },
+  "CatBoost (text features)": {
+    "weighted_f1": 0.6359,
+    "ms_per_review": 0.028
+  }
+}

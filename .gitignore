@@ -1,0 +1,4 @@
+results/*_adapter/
+raw/
+.ipynb_checkpoints/
+__pycache__/
